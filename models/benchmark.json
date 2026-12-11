@@ -1,0 +1,42 @@
+{
+  "dataset": "synthetic only",
+  "train_samples": 3750,
+  "test_samples": 1250,
+  "trees": 150,
+  "seed": 42,
+  "sklearn": "1.8.0",
+  "macro_f1": 0.9412699618300409,
+  "exact_match": 0.768,
+  "per_molecule": {
+    "H2O": {
+      "precision": 0.9966101695,
+      "recall": 0.9576547231,
+      "f1": 0.976744186,
+      "support": 614
+    },
+    "CO2": {
+      "precision": 0.9435336976,
+      "recall": 0.8662207358,
+      "f1": 0.9032258065,
+      "support": 598
+    },
+    "CH4": {
+      "precision": 0.9913043478,
+      "recall": 0.890625,
+      "f1": 0.9382716049,
+      "support": 640
+    },
+    "SO2": {
+      "precision": 0.9577464789,
+      "recall": 0.8888888889,
+      "f1": 0.9220338983,
+      "support": 612
+    },
+    "O2": {
+      "precision": 0.991708126,
+      "recall": 0.9417322835,
+      "f1": 0.9660743134,
+      "support": 635
+    }
+  }
+}
