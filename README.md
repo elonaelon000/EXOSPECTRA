@@ -44,13 +44,29 @@ The research will begin with published numerical spectra, measurement uncertaint
 | [MAST](https://mast.stsci.edu/) | Telescope observations |
 | [Planetary Spectrum Generator](https://psg.gsfc.nasa.gov/) | Physically grounded spectral modeling |
 
+## Interactive experiences
+
+The observatory now includes a moving starfield, animated planetary artwork, five selectable worlds, molecular signature plots, a photon animation and a five-molecule synthetic laboratory. Visitors can export spectra as CSV, explore illustrative alien skies, listen to spectral sonification, calculate light-travel time, solve a mystery spectrum and save a personalized discovery card.
+
+The browser laboratory includes bounded coordinate-descent template fitting. It is an educational inverse problem using the same simplified templates as the simulator, not independent validation or a trained ML model.
+
+## Run locally
+
+```bash
+git clone https://github.com/elonaelon000/EXOSPECTRA.git
+cd EXOSPECTRA
+python3 -m http.server 8000
+```
+
+Open http://localhost:8000 in your browser. No backend or API key is required for the interactive preview.
+
 ## Engineering
 
-The current observatory is a static HTML, CSS and JavaScript prototype designed for GitHub Pages. Python is used for the research workflow; NumPy, Pandas, SciPy and scikit-learn are planned for analysis and modeling.
+The current observatory is a static HTML, CSS and JavaScript observatory preview designed for GitHub Pages. Python is used for the research workflow; NumPy, Pandas, SciPy and scikit-learn are planned for analysis and modeling.
 
 ```text
 EXOSPECTRA/
-├── assets/readme/          Original visual artwork
+├── assets/\n│   ├── observatory.css    Visual design and animation\n│   ├── observatory.js     Interactive experiences\n│   └── readme/            Original visual artwork
 ├── research/
 │   └── download_prism.py   Data acquisition script
 ├── index.html              Observatory prototype
